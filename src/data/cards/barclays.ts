@@ -4,37 +4,6 @@ import { CreditCardInput } from "../types";
 import { CREDITS } from "@/data/credits";
 export const BARCLAYS_CARDS: Array<CreditCardInput> = [
   {
-    cardId: "bb54057b74adc9514885254a82fd8634",
-    name: "AAdvantage Aviator Red World Elite",
-    issuer: schemas.IssuersEnum.enum.BARCLAYS,
-    network: schemas.NetworksEnum.enum.MASTERCARD,
-    currency: schemas.CurrenciesEnum.enum.AMERICAN,
-    isBusiness: false,
-    annualFee: 99,
-    isAnnualFeeWaived: false,
-    universalCashbackPercent: 1,
-    url: "https://cards.barclaycardus.com/banking/cards/aadvantage-aviator-red-world-elite-mastercard/",
-    imageUrl: "/images/barclays/aadvantage-aviator-red-world-elite.png",
-    credits: [],
-    offers: [
-      {
-        amount: [{ amount: 50_000 }],
-        spend: 99,
-        days: 90,
-        credits: [],
-        details: "ANY purchase + AF.",
-      },
-    ],
-    historicalOffers: [
-      {
-        amount: [{ amount: 75_000 }],
-        spend: 99 + 0.01,
-        days: 90,
-        credits: [],
-      },
-    ],
-  },
-  {
     cardId: "4b3dee677718c19aace2e927e6e26704",
     name: "AAdvantage Aviator World Elite Business",
     issuer: schemas.IssuersEnum.enum.BARCLAYS,
